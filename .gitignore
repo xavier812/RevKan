@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+/client/node_modules/
+/server/node_modules/
+
+# Production builds
+dist/
+/client/dist/
+/server/dist/
+
+# Local Environment Variables
+.env
+/server/.env
+
+# Local file uploads
+/server/uploads/*
+!/server/uploads/.gitkeep
+
+# System logs and test logs
+*.log
+.system_generated/
+.agents/
+.gemini/
